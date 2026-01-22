@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="visuals">
+             
+        <h1>AIR POLLUTION</h1>
+        </div>
+       <div class="titel">
+        <h1>IN</h1><h1>AFRICA</h1>
+        </div>
+        <div class="img-wrapper">
+        <img src="div.svg" alt="">
+        </div>
+    </header>
+
+    <main>
+        <section class="section-1">
+            <h2>ABOUT THE PROJECT</h2>
+            <p>
+                This project focuses on air pollution and air quality in Africa. This issue has not been clearly highlighted before,
+                 and it is something that needs more attention. With this project, we aim to raise awareness and inform people about 
+                 this problem.
+            </p>
+        </section>
+
+        <section class="section-2">
+            <h2>HOW DO WE MEASURE THAT?</h2>
+            <p>
+               In the city, we have several tubes installed that measure air quality in specific areas. 
+               These tubes are manually installed and checked every month. At the end of each month, we 
+               collect the tubes and replace them with new ones for the next measurement period. Below, you can see 
+               what such a tube consists of
+            </p>
+        </section>
+        <section class="testing-tube-wrapper">
+            <img src="Testing-tube.svg" alt="">
+        </section>
+        <section class="map-section">
+           <div id="map"></div>
+        </section>
+
+        <section class="list-section">
+            <h2>What can you do</h2>
+            <p>Air pollution is a growing problem in Africa and it affects the health of many residents and students. 
+                Pollution from traffic, waste burning, and daily activities makes the air unhealthy to breathe. While the 
+                government plays an important role in improving air quality, local residents and students can also take 
+                simple actions to make a difference.</p>
+
+            <div class="action-buttons">
+            <button class="action-btn active" onclick="toonActie(0)">Mouth Masks</button>
+            <button class="action-btn" onclick="toonActie(1)">burn down waste</button>
+            <button class="action-btn" onclick="toonActie(2)">Try to walk short distances instead of driving</button>
+            </div>
+        <div class="action-content">
+        <h2 id="actie-titel">Mouth masks</h2>
+        <p id="actie-tekst">Wearing a face mask can help protect you from breathing in polluted air. This is especially important for people who travel by scooter or motorcycle, such as many residents and students.       A mask can reduce the amount of dust and exhaust fumes you inhale. Although it is not a complete solution, wearing a mask is much better than wearing nothing.</p>
+        </div>
+        </section>
+        <section>
+            <h2>Looking to the future</h2>
+            <p>
+                In the long term, better air quality in Africa requires improved infrastructure, such as cleaner vehicles, 
+                better roads, and stronger waste management systems. These changes depend on government action and national 
+                policies. However, the steps mentioned above are actions that residents and students can start taking today. 
+                By making small changes and encouraging others to do the same, the people of Africa can help create a cleaner 
+                and healthier environment for the future.
+            </p>
+        </section>
+    
+
+        
+    <section id="contact">
+
+        
+
+        
+
+        <h3>Got a question?</h3>
+        <p>Fill out the form below and we will get back to you.</p>
+        <form action="#" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Type your question here..." required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    </main>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
