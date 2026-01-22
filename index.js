@@ -69,7 +69,7 @@
     // --- INTERACTIEVE TIPS ---
 
 // 1. De data: Hier typ je de teksten die bij elk onderwerp horen
-var actieData = [
+let actieData = [
     {
         titel: "Mouth Masks",
         tekst: "Wearing a face mask can help protect you from breathing in polluted air. This is especially important for people who travel by scooter or motorcycle, such as many residents and students.       A mask can reduce the amount of dust and exhaust fumes you inhale. Although it is not a complete solution, wearing a mask is much better than wearing nothing."
@@ -87,9 +87,9 @@ var actieData = [
 // 2. De functie die wordt aangeroepen als je klikt
 function toonActie(index) {
     // A. Haal de elementen op die we moeten veranderen
-    var titelElement = document.getElementById('actie-titel');
-    var tekstElement = document.getElementById('actie-tekst');
-    var alleKnoppen = document.querySelectorAll('.action-btn');
+    let titelElement = document.getElementById('actie-titel');
+    let tekstElement = document.getElementById('actie-tekst');
+    let alleKnoppen = document.querySelectorAll('.action-btn');
 
     // B. Verander de tekst op basis van de index (0, 1 of 2)
     titelElement.innerText = actieData[index].titel;
