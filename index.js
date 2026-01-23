@@ -1,3 +1,42 @@
+// --- LOGICA VOOR MODAL 1 ---
+let modal1 = document.getElementById("uitlegModal1");
+let img1 = document.getElementById("uitlegImg1");
+let sluit1 = document.getElementById("sluitModal1");
+
+img1.onclick = function() { modal1.style.display = "block"; }
+sluit1.onclick = function() { modal1.style.display = "none"; }
+
+// --- LOGICA VOOR MODAL 2 ---
+let modal2 = document.getElementById("uitlegModal2");
+let img2 = document.getElementById("uitlegImg2");
+let sluit2 = document.getElementById("sluitModal2");
+
+img2.onclick = function() { modal2.style.display = "block"; }
+sluit2.onclick = function() { modal2.style.display = "none"; }
+
+let modal3 = document.getElementById("uitlegModal3");
+let img3 = document.getElementById("uitlegImg3");
+let sluit3 = document.getElementById("sluitModal3");
+
+img3.onclick = function() { modal3.style.display = "block"; }
+sluit3.onclick = function() { modal3.style.display = "none"; }
+
+let modal4 = document.getElementById("uitlegModal4");
+let img4 = document.getElementById("uitlegImg4");
+let sluit4 = document.getElementById("sluitModal4");
+
+img4.onclick = function() { modal4.style.display = "block"; }
+sluit4.onclick = function() { modal4.style.display = "none"; }
+
+// --- SLUITEN ALS JE NAAST HET VAK KLIKT ---
+window.onclick = function(event) {
+    if (event.target == modal1) { modal1.style.display = "none"; }
+    if (event.target == modal2) { modal2.style.display = "none"; }
+    if (event.target == modal3) { modal3.style.display = "none"; }
+    if (event.target == modal4) { modal4.style.display = "none"; }
+}
+
+
 // 1. Initialiseer de kaart (Gecentreerd op Kumasi)
     let map = L.map('map').setView([6.6885, -1.6244], 12);
 
