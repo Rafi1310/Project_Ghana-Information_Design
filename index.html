@@ -44,7 +44,23 @@
             <img src="Testing-tube.svg" alt="">
         </section>
         <section class="map-section">
-           <div id="map"></div>
+            <div class="controls">
+    <label for="maandSelect">Kies een maand:</label>
+    <select id="maandSelect" onchange="updateKaart()">
+        <option value="mei">Mei</option>
+        <option value="juni">Juni</option>
+        <option value="juli">Juli</option>
+        <option value="augustus">Augustus</option>
+        <option value="september">September</option>
+        <option value="oktober">Oktober</option>
+        <option value="november">November</option>
+        <option value="december">December</option>
+    </select>
+            </div>
+
+<div id="map"></div>
+
+
         </section>
 
         <section class="list-section">
