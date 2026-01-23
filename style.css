@@ -8,19 +8,22 @@ body {
 }
 
 h1 {
-    color: #006B3F;
+    color: #006B3F; 
+}
+
+
+.visuals {
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 30px;
     text-align: left;
+    margin-bottom: 0;
+    margin-left: 3em;
 }
 
-header h1 {
-    font-size: 4em;
-}
-
-.visuals {
-    text-align: left;
+.visuals h1 {
+    font-size: 3em;
 }
 
 .titel {
@@ -28,10 +31,16 @@ header h1 {
     justify-content: center;
     align-items: center;
     gap: 30px;
+    margin-top: 0;
+}
+
+.titel h1 {
+    font-size: 3em;
 }
 
 .titel h1:nth-child(2) {
     color: orange;
+    text-decoration: underline;
 }
 
 
